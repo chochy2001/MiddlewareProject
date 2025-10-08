@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Java/Kotlin
+*.class
+*.jar
+*.war
+build/
+target/
+.gradle/
+out/
+bin/
+
+# Python
+*.pyc
+__pycache__/
+venv/
+.venv/
+*.egg-info/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
