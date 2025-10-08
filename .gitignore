@@ -36,3 +36,7 @@ logs/
 # Temporary files
 *.tmp
 *.bak
+
+# Claude Code configuration
+.claude/
+.specify/
