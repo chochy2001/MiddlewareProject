@@ -5,7 +5,7 @@
 
 set -e
 
-ODBC_BASE_URL="http://localhost:8081"
+ODBC_BASE_URL="http://localhost:8082"
 KAFKA_CONSUMER_CMD="docker exec middleware-kafka kafka-console-consumer --bootstrap-server localhost:9092 --topic crud-events --from-beginning --timeout-ms 5000"
 
 echo "========================================="

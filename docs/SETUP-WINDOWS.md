@@ -95,7 +95,7 @@ Update your `.env` file in the `odbc-sqlserver-api/` directory:
 ```env
 ODBC_DSN=SqlServerCrudDB
 KAFKA_BOOTSTRAP=localhost:9092
-SERVICE_PORT=8081
+SERVICE_PORT=8082
 ```
 
 ## Troubleshooting
@@ -130,5 +130,5 @@ After configuring the DSN:
 
 1. Navigate to `odbc-sqlserver-api/`
 2. Install Python dependencies: `pip install -r requirements.txt`
-3. Start the ODBC service: `uvicorn app.main:app --host 0.0.0.0 --port 8081`
-4. Test the endpoints: `curl http://localhost:8081/odbc/customers`
+3. Start the ODBC service: `uvicorn app.main:app --host 0.0.0.0 --port 8082`
+4. Test the endpoints: `curl http://localhost:8082/odbc/customers`

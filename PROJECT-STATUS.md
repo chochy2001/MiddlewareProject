@@ -103,8 +103,9 @@ All middleware services have been fully implemented, tested, and documented. The
 ### Apple Silicon (ARM64) Specific
 1. **SQL Server**: Requires emulation, causes OOM errors
 2. **Azure SQL Edge**: Permission issues on ARM64
-3. **Memory**: Running Oracle (4GB) + Kafka + SQL Server exceeds available memory
-4. **Recommendation**: Use remote SQL Server or deploy to x86_64
+3. **Memory**: Running Oracle (4GB) + Kafka simultaneously exceeds available memory (confirmed: Kafka exits with code 137)
+4. **Port Conflict**: Changed ODBC service from port 8081 to 8082 to avoid conflict with other services
+5. **Recommendation**: Use remote SQL Server or deploy to x86_64 for full stack testing
 
 ### Solutions
 - **Development**: Use JDBC service on ARM64, remote SQL Server for ODBC

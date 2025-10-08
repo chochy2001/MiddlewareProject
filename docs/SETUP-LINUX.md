@@ -233,7 +233,7 @@ Configure:
 ```env
 ODBC_DSN=SqlServerCrudDB
 KAFKA_BOOTSTRAP=localhost:9092
-SERVICE_PORT=8081
+SERVICE_PORT=8082
 ```
 
 ## Running the ODBC Service
@@ -243,29 +243,29 @@ SERVICE_PORT=8081
 source venv/bin/activate
 
 # Start FastAPI service
-uvicorn app.main:app --host 0.0.0.0 --port 8081 --reload
+uvicorn app.main:app --host 0.0.0.0 --port 8082 --reload
 ```
 
-Service will be available at: `http://localhost:8081`
+Service will be available at: `http://localhost:8082`
 
 ## Testing the Service
 
 ### Health Check
 
 ```bash
-curl http://localhost:8081/odbc/health
+curl http://localhost:8082/odbc/health
 ```
 
 ### List Customers
 
 ```bash
-curl http://localhost:8081/odbc/customers
+curl http://localhost:8082/odbc/customers
 ```
 
 ### Create Customer
 
 ```bash
-curl -X POST http://localhost:8081/odbc/customers \
+curl -X POST http://localhost:8082/odbc/customers \
   -H "Content-Type: application/json" \
   -d '{"name":"Linux Test User","email":"linux@example.com"}'
 ```
@@ -273,7 +273,7 @@ curl -X POST http://localhost:8081/odbc/customers \
 ### Get Customer by ID
 
 ```bash
-curl http://localhost:8081/odbc/customers/1
+curl http://localhost:8082/odbc/customers/1
 ```
 
 ## Common Issues
@@ -304,12 +304,12 @@ sudo apt-get install --reinstall msodbcsql18
 
 Verify driver path in `/etc/odbcinst.ini`.
 
-### Port 8081 already in use
+### Port 8082 already in use
 
 Find process using the port:
 
 ```bash
-sudo lsof -i :8081
+sudo lsof -i :8082
 ```
 
 Kill if needed:
@@ -338,7 +338,7 @@ Type=simple
 User=your-username
 WorkingDirectory=/path/to/odbc-sqlserver-api
 Environment="PATH=/path/to/odbc-sqlserver-api/venv/bin"
-ExecStart=/path/to/odbc-sqlserver-api/venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8081
+ExecStart=/path/to/odbc-sqlserver-api/venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8082
 Restart=always
 
 [Install]

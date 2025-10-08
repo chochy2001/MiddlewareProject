@@ -82,14 +82,14 @@ cp .env.example .env
 python -m app.main
 ```
 
-The API will be available at `http://localhost:8081`
+The API will be available at `http://localhost:8082`
 
 ### Docker Deployment
 
 Build and run the container:
 ```bash
 docker build -t odbc-sqlserver-api .
-docker run -p 8081:8081 --env-file .env odbc-sqlserver-api
+docker run -p 8082:8082 --env-file .env odbc-sqlserver-api
 ```
 
 ## Configuration
@@ -100,7 +100,7 @@ Environment variables (`.env` file):
 # Application Configuration
 APP_NAME=ODBC SQL Server API
 APP_VERSION=1.0.0
-APP_PORT=8081
+APP_PORT=8082
 
 # SQL Server Configuration
 SQLSERVER_HOST=localhost
@@ -125,38 +125,38 @@ LOG_LEVEL=INFO
 
 - **GET** `/health` - Check service health
   ```bash
-  curl http://localhost:8081/health
+  curl http://localhost:8082/health
   ```
 
 ### Customer Operations
 
 - **GET** `/odbc/customers` - Get all customers
   ```bash
-  curl http://localhost:8081/odbc/customers
+  curl http://localhost:8082/odbc/customers
   ```
 
 - **GET** `/odbc/customers/{id}` - Get customer by ID
   ```bash
-  curl http://localhost:8081/odbc/customers/1
+  curl http://localhost:8082/odbc/customers/1
   ```
 
 - **POST** `/odbc/customers` - Create new customer
   ```bash
-  curl -X POST http://localhost:8081/odbc/customers \
+  curl -X POST http://localhost:8082/odbc/customers \
     -H "Content-Type: application/json" \
     -d '{"name": "John Doe", "email": "john@example.com"}'
   ```
 
 - **PUT** `/odbc/customers/{id}` - Update customer
   ```bash
-  curl -X PUT http://localhost:8081/odbc/customers/1 \
+  curl -X PUT http://localhost:8082/odbc/customers/1 \
     -H "Content-Type: application/json" \
     -d '{"name": "John Updated", "email": "john.updated@example.com"}'
   ```
 
 - **DELETE** `/odbc/customers/{id}` - Delete customer
   ```bash
-  curl -X DELETE http://localhost:8081/odbc/customers/1
+  curl -X DELETE http://localhost:8082/odbc/customers/1
   ```
 
 ## Testing

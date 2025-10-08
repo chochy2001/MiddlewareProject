@@ -46,7 +46,7 @@ Follow these steps to set up and run the complete system in approximately 60 min
 **System Requirements**:
 - 8GB RAM minimum (16GB recommended)
 - 10GB free disk space
-- Ports available: 1433, 1521, 8080, 8081, 9092
+- Ports available: 1433, 1521, 8080, 8082, 9092
 
 ### Step 1: Infrastructure Setup (15 minutes)
 
@@ -205,16 +205,16 @@ cp .env.example .env
 # Edit .env and verify:
 # ODBC_DSN=SqlServerCrudDB
 # KAFKA_BOOTSTRAP=localhost:9092
-# SERVICE_PORT=8081
+# SERVICE_PORT=8082
 ```
 
 **4.4. Start service and verify**:
 ```bash
 # Start FastAPI service
-uvicorn app.main:app --host 0.0.0.0 --port 8081 --reload
+uvicorn app.main:app --host 0.0.0.0 --port 8082 --reload
 
 # In another terminal, test health endpoint
-curl http://localhost:8081/odbc/health
+curl http://localhost:8082/odbc/health
 
 # Expected response:
 # {"status":"healthy","database":"connected","kafka":"connected","service":"odbc"}
@@ -261,7 +261,7 @@ After setup, verify:
 - [ ] Oracle database accessible with sample data (3 customers)
 - [ ] SQL Server database accessible with sample data (3 customers)
 - [ ] JDBC service responds at `http://localhost:8080/jdbc/health`
-- [ ] ODBC service responds at `http://localhost:8081/odbc/health`
+- [ ] ODBC service responds at `http://localhost:8082/odbc/health`
 - [ ] JDBC CRUD operations work (demo script passes)
 - [ ] ODBC CRUD operations work (demo script passes)
 - [ ] Kafka events published for all mutations
@@ -273,7 +273,7 @@ After setup, verify:
 ```bash
 # Check what's using ports
 lsof -i :8080  # Tomcat
-lsof -i :8081  # FastAPI
+lsof -i :8082  # FastAPI
 lsof -i :9092  # Kafka
 
 # Kill processes or change ports in configuration
@@ -324,9 +324,9 @@ For detailed troubleshooting, see [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING
 - `PUT /customers/{id}` - Update customer
 - `DELETE /customers/{id}` - Delete customer
 
-### ODBC Service (Port 8081)
+### ODBC Service (Port 8082)
 
-- **Base URL**: `http://localhost:8081/odbc`
+- **Base URL**: `http://localhost:8082/odbc`
 - **Database**: SQL Server 2022
 - **Technology**: Python + FastAPI + pyodbc
 

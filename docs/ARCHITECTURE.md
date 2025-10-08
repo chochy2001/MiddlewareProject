@@ -15,7 +15,7 @@ The system demonstrates event-driven microservices architecture with two indepen
 └───────────────┬───────────────────────────┬─────────────────────┘
                 │                           │
                 │ HTTP/REST                 │ HTTP/REST
-                │ Port 8080                 │ Port 8081
+                │ Port 8080                 │ Port 8082
                 ▼                           ▼
 ┌───────────────────────────┐   ┌───────────────────────────┐
 │    JDBC Service           │   │    ODBC Service           │
@@ -355,7 +355,7 @@ Both services expose identical REST APIs to demonstrate technology-agnostic inte
 
 **Base URLs**:
 - JDBC Service: `http://localhost:8080/jdbc`
-- ODBC Service: `http://localhost:8081/odbc`
+- ODBC Service: `http://localhost:8082/odbc`
 
 **Endpoints**:
 
@@ -432,7 +432,7 @@ Both services expose identical REST APIs to demonstrate technology-agnostic inte
 │  └──────────────────────────────────┘  │
 │  ┌──────────┐           ┌──────────┐   │
 │  │ Tomcat   │           │ Uvicorn  │   │
-│  │  :8080   │           │  :8081   │   │
+│  │  :8080   │           │  :8082   │   │
 │  └──────────┘           └──────────┘   │
 └────────────────────────────────────────┘
 ```

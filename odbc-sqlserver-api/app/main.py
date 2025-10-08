@@ -133,7 +133,7 @@ async def health_check():
 if __name__ == "__main__":
     import uvicorn
 
-    port = int(os.getenv("APP_PORT", "8081"))
+    port = int(os.getenv("APP_PORT", "8082"))
 
     uvicorn.run(
         "app.main:app",

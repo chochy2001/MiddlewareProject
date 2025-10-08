@@ -154,7 +154,7 @@ Update `.env`:
 ```env
 ODBC_DSN=SqlServerCrudDB
 KAFKA_BOOTSTRAP=localhost:9092
-SERVICE_PORT=8081
+SERVICE_PORT=8082
 ```
 
 ## Python Setup
@@ -189,17 +189,17 @@ You should see `ODBC Driver 18 for SQL Server` in the output.
 source venv/bin/activate
 
 # Start FastAPI service
-uvicorn app.main:app --host 0.0.0.0 --port 8081 --reload
+uvicorn app.main:app --host 0.0.0.0 --port 8082 --reload
 ```
 
 ## Testing the Service
 
 ```bash
 # List customers
-curl http://localhost:8081/odbc/customers
+curl http://localhost:8082/odbc/customers
 
 # Create customer
-curl -X POST http://localhost:8081/odbc/customers \
+curl -X POST http://localhost:8082/odbc/customers \
   -H "Content-Type: application/json" \
   -d '{"name":"Test User","email":"test@example.com"}'
 ```
@@ -226,12 +226,12 @@ sudo nano /usr/local/etc/odbc.ini
 
 Ensure `TrustServerCertificate = yes` is in your DSN configuration.
 
-### Port already in use (8081)
+### Port already in use (8082)
 
 Check for processes using the port:
 
 ```bash
-lsof -i :8081
+lsof -i :8082
 ```
 
 ## Next Steps
@@ -240,4 +240,4 @@ After successful setup:
 
 1. Run the demo script: `./scripts/demo-crud-odbc.sh`
 2. Monitor Kafka events: `./scripts/kafka-consumer.sh`
-3. Check service health: `curl http://localhost:8081/odbc/health`
+3. Check service health: `curl http://localhost:8082/odbc/health`

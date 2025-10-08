@@ -5,7 +5,7 @@
 set -e
 
 JDBC_URL="http://localhost:8080/jdbc"
-ODBC_URL="http://localhost:8081/odbc"
+ODBC_URL="http://localhost:8082/odbc"
 
 echo "==============================================="
 echo "  CRUD JDBC/ODBC + Kafka Middleware Demo"
@@ -33,7 +33,7 @@ echo "✓ JDBC service is running"
 # Check ODBC service
 if ! curl -s "$ODBC_URL/health" > /dev/null 2>&1; then
     echo "❌ ODBC service is not running at $ODBC_URL"
-    echo "   Start the ODBC service: cd odbc-sqlserver-api && uvicorn app.main:app --port 8081"
+    echo "   Start the ODBC service: cd odbc-sqlserver-api && uvicorn app.main:app --port 8082"
     exit 1
 fi
 echo "✓ ODBC service is running"

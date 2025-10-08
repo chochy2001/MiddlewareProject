@@ -98,7 +98,7 @@ lsof -i :9092
 lsof -i :1521
 lsof -i :1433
 lsof -i :8080
-lsof -i :8081
+lsof -i :8082
 
 # Windows
 netstat -ano | findstr :9092
@@ -589,7 +589,7 @@ ps aux | grep uvicorn
 2. **Verify port binding**:
 ```bash
 netstat -an | grep LISTEN | grep 8080
-netstat -an | grep LISTEN | grep 8081
+netstat -an | grep LISTEN | grep 8082
 ```
 
 3. **Check firewall**:

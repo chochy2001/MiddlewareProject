@@ -64,8 +64,8 @@ fi
 # Start the service
 echo ""
 print_success "Starting ODBC SQL Server API..."
-print_info "Service will be available at http://localhost:8081"
-print_info "API documentation at http://localhost:8081/docs"
+print_info "Service will be available at http://localhost:8082"
+print_info "API documentation at http://localhost:8082/docs"
 print_info "Press Ctrl+C to stop"
 echo ""
 
