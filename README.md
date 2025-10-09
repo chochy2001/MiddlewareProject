@@ -120,7 +120,7 @@ Es un patrón de diseño donde los componentes del sistema se comunican mediante
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                        CLIENTES / USUARIOS                       │
+│                        CLIENTES / USUARIOS                      │
 └────────────┬────────────────────────────────┬───────────────────┘
              │                                │
              ▼                                ▼
@@ -1112,7 +1112,7 @@ docker compose logs -f sqlserver
 
 **Asignatura**: Administración de Servicios de Internet (ASI)
 **Práctica**: #6 - Middleware y Conectividad a Bases de Datos
-**Institución**: [Tu institución]
+**Institución**: [UNAM, Facultad de Ingenieria]
 **Año**: 2025
 
 ---
