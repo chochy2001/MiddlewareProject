@@ -54,7 +54,7 @@ ODBC configuration is stored in these files:
 Run the provided configuration script:
 
 ```bash
-cd /Users/jorgesalgadomiranda/Documents/Apps/proyectoMiddleware
+cd <repo-root>
 sudo ./deploy/sqlserver/configure-odbc-dsn.sh
 ```
 

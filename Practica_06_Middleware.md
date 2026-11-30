@@ -956,7 +956,7 @@ Se realizó control de versiones con Git para documentar todos los cambios:
 
 ```bash
 # [1] Inicializar repositorio (si no existe)
-cd /Users/jorgesalgadomiranda/Documents/Apps/proyectoMiddleware
+cd <repo-root>
 git init
 
 # [2] Añadir archivos al staging

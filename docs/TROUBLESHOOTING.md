@@ -716,5 +716,5 @@ curl -X POST http://localhost:8080/jdbc/customers -H "Content-Type: application/
 
 For additional help, consult:
 - [Architecture Documentation](ARCHITECTURE.md)
-- [Platform Setup Guides](SETUP-WINDOWS.md, SETUP-MACOS.md, SETUP-LINUX.md)
-- [API Contracts](../specs/001-crud-jdbc-odbc/contracts/)
+- Platform Setup Guides: [Windows](SETUP-WINDOWS.md), [macOS](SETUP-MACOS.md), [Linux](SETUP-LINUX.md)
+- API Contracts: `specs/001-crud-jdbc-odbc/contracts/` (not included in this repository)

@@ -473,7 +473,7 @@ Both services expose identical REST APIs to demonstrate technology-agnostic inte
 
 ## Technology Decisions
 
-See [research.md](../specs/001-crud-jdbc-odbc/research.md) for detailed rationale on:
+See `specs/001-crud-jdbc-odbc/research.md` (historical design doc, not included in this repository) for detailed rationale on:
 - Why Ktor over Spring Boot
 - Why HikariCP for connection pooling
 - Why confluent-kafka-python over kafka-python
@@ -482,7 +482,7 @@ See [research.md](../specs/001-crud-jdbc-odbc/research.md) for detailed rational
 
 ## References
 
-- [API Contracts](../specs/001-crud-jdbc-odbc/contracts/)
-- [Data Model](../specs/001-crud-jdbc-odbc/data-model.md)
-- [Implementation Plan](../specs/001-crud-jdbc-odbc/plan.md)
-- [Quickstart Guide](../specs/001-crud-jdbc-odbc/quickstart.md)
+- API Contracts: `specs/001-crud-jdbc-odbc/contracts/` (not included in this repository)
+- Data Model: `specs/001-crud-jdbc-odbc/data-model.md` (not included in this repository)
+- Implementation Plan: `specs/001-crud-jdbc-odbc/plan.md` (not included in this repository)
+- Quickstart Guide: `specs/001-crud-jdbc-odbc/quickstart.md` (not included in this repository)
