@@ -526,6 +526,6 @@ docker exec -it middleware-kafka kafka-console-producer \
 ## References
 
 - [Kafka Documentation](https://kafka.apache.org/documentation/)
-- [Event Schema](../specs/001-crud-jdbc-odbc/contracts/kafka-events.schema.json)
+- Event Schema: `specs/001-crud-jdbc-odbc/contracts/kafka-events.schema.json` (not included in this repository)
 - [Architecture Overview](ARCHITECTURE.md)
 - [Troubleshooting Guide](TROUBLESHOOTING.md)
